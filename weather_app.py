@@ -20,7 +20,7 @@ except ImportError:
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 API_KEY = API_KEY = (
-    "8afdfe690afa4cbceee52e61bbc41731"  # line 13 of weather_app.py # <-- Replace with your free key from openweathermap.org
+    "paste_your_exact_key_here"  # line 13 of weather_app.py # <-- Replace with your free key from openweathermap.org
 )
 BASE_URL = "https://api.openweathermap.org/data/2.5"
 UNITS = "metric"  # metric = Celsius | imperial = Fahrenheit
